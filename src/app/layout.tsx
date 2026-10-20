@@ -1,11 +1,30 @@
 import type { Metadata } from "next";
-import { Nunito_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { Providers } from "./providers";
 
-const nunitoSans = Nunito_Sans({
-  variable: "--font-nunito-sans",
-  subsets: ["latin"],
+// Bellerose for body copy and paragraphs, Coolvetica for headings.
+const bellerose = localFont({
+  src: "../../public/fonts/Bellerose.ttf",
+  variable: "--font-bellerose",
+  display: "swap",
+});
+
+const coolvetica = localFont({
+  src: [
+    {
+      path: "../../public/fonts/Coolvetica Rg.otf",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "../../public/fonts/Coolvetica Rg It.otf",
+      weight: "400",
+      style: "italic",
+    },
+  ],
+  variable: "--font-coolvetica",
+  display: "swap",
 });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
@@ -43,9 +62,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${bellerose.variable} ${coolvetica.variable}`}>
       <body
-        className={`${nunitoSans.variable} antialiased`}
+        className="antialiased"
         suppressHydrationWarning
       >
         <Providers>{children}</Providers>
