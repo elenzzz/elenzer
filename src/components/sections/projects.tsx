@@ -6,7 +6,14 @@ interface Project {
   title: string;
   category: string;
   description: string;
-  provider: "drive" | "youtube" | "vimeo";
+  provider:
+    | "drive"
+    | "youtube"
+    | "youtube-short"
+    | "vimeo"
+    | "tiktok"
+    | "instagram";
+  href?: string;
   videoId: string;
   clipStart: number;
   clipEnd: number;
@@ -56,8 +63,43 @@ const projects: Project[] = [
   },
 ];
 
+// Short-form, vertical (9:16) edits for Shorts, Reels and TikTok.
+const shorts: Project[] = [
+  {
+    id: 100,
+    title: "Sabores de cordillera",
+    category: "Vimeo",
+    description: "Vertical cut.",
+    provider: "vimeo",
+    videoId: "1237656057",
+    clipStart: 0,
+    clipEnd: 5,
+  },
+  {
+    id: 101,
+    title: "@elenzedits",
+    category: "TikTok",
+    description: "Vertical cut for TikTok.",
+    provider: "tiktok",
+    videoId: "7679574117170924821",
+    href: "https://www.tiktok.com/@elenzedits/video/7679574117170924821",
+    clipStart: 0,
+    clipEnd: 5,
+  },
+  {
+    id: 102,
+    title: "Reel",
+    category: "Vimeo",
+    description: "Vertical cut for Reels.",
+    provider: "vimeo",
+    videoId: "1237656958",
+    clipStart: 0,
+    clipEnd: 5,
+  },
+];
+
 const buildVideoUrl = (project: Project) => {
-  if (project.provider === "youtube") {
+  if (project.provider === "youtube" || project.provider === "youtube-short") {
     const videoId = project.videoId.split("?")[0];
     const params = new URLSearchParams({
       autoplay: "1",
@@ -77,15 +119,40 @@ const buildVideoUrl = (project: Project) => {
     });
     return `https://player.vimeo.com/video/${project.videoId}?${params}`;
   }
+  if (project.provider === "tiktok") {
+    const params = new URLSearchParams({
+      autoplay: "1",
+      muted: "1",
+      loop: "1",
+      controls: "0",
+      description: "0",
+      music_info: "0",
+      rel: "0",
+    });
+    return `https://www.tiktok.com/player/v1/${project.videoId}?${params}`;
+  }
+  if (project.provider === "instagram") {
+    return `https://www.instagram.com/reel/${project.videoId}/embed/`;
+  }
 };
 
 const buildVideoLink = (project: Project) => {
+  if (project.href) return project.href;
   if (project.provider === "youtube") {
     const videoId = project.videoId.split("?")[0];
     return `https://youtu.be/${videoId}`;
   }
+  if (project.provider === "youtube-short") {
+    return `https://youtube.com/shorts/${project.videoId.split("?")[0]}`;
+  }
   if (project.provider === "vimeo") {
     return `https://vimeo.com/${project.videoId}`;
+  }
+  if (project.provider === "tiktok") {
+    return `https://www.tiktok.com/@elenzervisuals/video/${project.videoId}`;
+  }
+  if (project.provider === "instagram") {
+    return `https://www.instagram.com/reel/${project.videoId}/`;
   }
 };
 
@@ -139,6 +206,78 @@ const ProjectCard = ({
   );
 };
 
+const ShortCard = ({ project, index }: { project: Project; index: number }) => {
+  const { ref, isVisible } = useScrollAnimation({
+    threshold: 0.15,
+  });
+
+  return (
+    <div
+      ref={ref}
+      className={`w-full max-w-80 md:w-72 lg:w-80 transition-all duration-700 ${
+        isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-16"
+      }`}
+      style={{ transitionDelay: `${index * 150}ms` }}
+    >
+      {/* The player stays interactive: TikTok and Instagram need a tap to
+          play or to accept their cookie notice. */}
+      <div className="project-card relative aspect-[9/16] w-full bg-muted">
+        <iframe
+          src={buildVideoUrl(project)}
+          title={project.title}
+          className="absolute inset-0 h-full w-full"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+          loading="lazy"
+        />
+      </div>
+      <a
+        href={buildVideoLink(project)}
+        target="_blank"
+        rel="noreferrer"
+        className="mt-4 flex items-baseline justify-between gap-4 font-body text-sm transition-colors hover:text-blush focus-visible:text-blush"
+      >
+        <span className="font-heading text-base text-foreground">
+          {project.title}
+        </span>
+        <span className="shrink-0 text-muted-foreground">
+          {project.category} ↗
+        </span>
+      </a>
+    </div>
+  );
+};
+
+const ShortsRow = () => {
+  const { ref, isVisible } = useScrollAnimation();
+
+  return (
+    <div className="mt-24 md:mt-32">
+      <div
+        ref={ref}
+        className={`text-center mb-12 transition-all duration-700 ${
+          isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
+        }`}
+      >
+        <h3 className="font-heading text-3xl md:text-4xl font-medium mb-4">
+          Short-form
+        </h3>
+        <p className="font-body text-muted-foreground max-w-xl mx-auto">
+          Fast, scroll-stopping cuts for Shorts, Reels and TikTok, framed 9:16
+          from the first frame
+        </p>
+      </div>
+
+      {/* Phone-sized frames, centred and wrapping as more are added */}
+      <div className="flex flex-wrap justify-center gap-10 md:gap-8">
+        {shorts.map((short, index) => (
+          <ShortCard key={short.id} project={short} index={index} />
+        ))}
+      </div>
+    </div>
+  );
+};
+
 const ProjectsSection = () => {
   const { ref: headerRef, isVisible: headerVisible } = useScrollAnimation();
 
@@ -178,6 +317,9 @@ const ProjectsSection = () => {
             />
           ))}
         </div>
+
+        {/* Short-form / vertical */}
+        <ShortsRow />
 
         {/* CTA */}
         <div className="text-center mt-16">

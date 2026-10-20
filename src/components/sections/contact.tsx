@@ -29,8 +29,8 @@ const socialLinks = [
   {
     name: "TikTok",
     icon: Tiktok,
-    href: "https://tiktok.com/@elenzervisuals",
-    handle: "@elenzervisuals",
+    href: "https://tiktok.com/@elenzedits",
+    handle: "@elenzedits",
     color: "hover:bg-black",
   },
 ];

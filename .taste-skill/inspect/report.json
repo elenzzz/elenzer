@@ -1,0 +1,1658 @@
+{
+ "url": "http://localhost:3000",
+ "at": "2026-10-20T15:42:16.007Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.79,
+    1,
+    0.56,
+    0.6,
+    0.62,
+    1
+   ],
+   "motion": {
+    "elements": 25,
+    "css": 3,
+    "transitions": 20,
+    "scripted": 2,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 5170,
+     "screens": 5.7,
+     "words": 327,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 5,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 2,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "about-portrait-2.jpeg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "🧁",
+      "💖",
+      "🌸",
+      "💋",
+      "✨"
+     ]
+    },
+    "hero": {
+     "text": "Bringing Your Story to Life",
+     "words": 5,
+     "chars": 27,
+     "lines": 2,
+     "size": 96,
+     "vw": 6.7,
+     "font": "Playfair Display",
+     "weight": 500,
+     "tracking": 0,
+     "leading": 1.25,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.59,
+     "top": 258,
+     "mixedFonts": [
+      "Playfair Display",
+      "Playfair Display italic"
+     ],
+     "gradientText": true,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Bringing Your Story to Life",
+     "words": 5,
+     "lines": 2,
+     "size": 96,
+     "font": "Playfair Display"
+    },
+    "headings": [
+     {
+      "text": "Bringing Your Story to Life",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 96,
+      "vw": 6.7,
+      "font": "Playfair Display",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.59,
+      "top": 258,
+      "mixedFonts": [
+       "Playfair Display",
+       "Playfair Display italic"
+      ],
+      "gradientText": true,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Hey, I'm Elyana",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Playfair Display",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 1064,
+      "mixedFonts": [
+       "Playfair Display",
+       "Playfair Display italic"
+      ],
+      "gradientText": true,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Featured Projects",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Playfair Display",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 2146,
+      "mixedFonts": [
+       "Playfair Display",
+       "Playfair Display italic"
+      ],
+      "gradientText": true,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Short-form & Vertical",
+      "words": 3,
+      "chars": 21,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Playfair Display",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 3166,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Let's Create Together",
+      "words": 3,
+      "chars": 21,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Playfair Display",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.59,
+      "top": 4378,
+      "mixedFonts": [
+       "Playfair Display",
+       "Playfair Display italic"
+      ],
+      "gradientText": true,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "\"Every story deserves to be told beautifully\"",
+      "words": 7,
+      "chars": 45,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Playfair Display",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.59,
+      "top": 4874,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 6,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 6,
+     "medianWords": 3,
+     "mixedFontHeadings": 4
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Nunito Sans",
+       "share": 0.79,
+       "mono": false
+      },
+      {
+       "family": "Playfair Display",
+       "share": 0.21,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      14,
+      16,
+      18,
+      20,
+      24,
+      30,
+      36,
+      48,
+      96
+     ],
+     "sizeCount": 10,
+     "notLoaded": [
+      "Playfair Display"
+     ],
+     "body": {
+      "font": "Nunito Sans",
+      "size": 16,
+      "leading": 1.63,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 65,
+     "max": {
+      "size": 96,
+      "vw": 6.7,
+      "font": "Playfair Display",
+      "text": "Bringing Your to Life"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 6,
+     "microLabelShare": 0.036,
+     "microSamples": [
+      "Video Editor & Content Creator",
+      "Scroll",
+      "About Me",
+      "What I Do",
+      "My Work",
+      "Get In Touch"
+     ],
+     "upperShare": 0.04,
+     "centerShare": 0.38,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Video Editor & Content Creator",
+      "above": "Bringing Your Story to Life",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 222
+     },
+     {
+      "text": "About Me",
+      "above": "Hey, I'm Elyana",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 1028
+     },
+     {
+      "text": "My Work",
+      "above": "Featured Projects",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2110
+     },
+     {
+      "text": "Get In Touch",
+      "above": "Let's Create Together",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 4342
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 1982,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#737373",
+       "share": 0.6
+      },
+      {
+       "color": "#0a0a0a",
+       "share": 0.19
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.09
+      },
+      {
+       "color": "#171717",
+       "share": 0.04
+      },
+      {
+       "color": "#e8d1f0",
+       "share": 0.04
+      }
+     ],
+     "button": {
+      "bg": "#7a37be",
+      "hsl": {
+       "h": 270,
+       "s": 0.55,
+       "l": 0.48
+      },
+      "fg": "#fafafa"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 2,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "View My Work",
+      "Let's Connect"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 8,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "img.relative.rounded-2xl → rgba(122, 55, 190, 0.28) 0px 20px 50px -15px",
+      "a.group/project.project-card → rgba(122, 55, 190, 0.18) 0px 8px 30px -8px",
+      "a.group/project.project-card → rgba(122, 55, 190, 0.18) 0px 8px 30px -8px",
+      "a.group/project.project-card → rgba(122, 55, 190, 0.18) 0px 8px 30px -8px"
+     ],
+     "gradients": 8,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.absolute.inset-0 → linear-gradient(oklab(0.999998 -0.00000980496 0.0000234246 / 0.7) 0%, oklab(0.999998 -0.00000980496 0.00002342",
+      "section#about.py-24.md:py-32 → linear-gradient(rgb(230, 222, 237) 0%, rgb(224, 213, 235) 100%)",
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0 0 0 / 0.7) 0%, oklab(0 0 0 / 0.1) 50%, rgba(0, 0, 0, 0) 100%)",
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0 0 0 / 0.7) 0%, oklab(0 0 0 / 0.1) 50%, rgba(0, 0, 0, 0) 100%)"
+     ],
+     "gradientText": 6,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 4,
+     "dashed": 0,
+     "blurred": 4,
+     "roundedBoxes": 16,
+     "boxRadius": 16,
+     "squareMedia": 1,
+     "roundedMedia": 1,
+     "mediaRadius": 18,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 2334
+      },
+      {
+       "count": 4,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 4590
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "bg-image",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 5,
+     "fixed": true,
+     "height": 80,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "nunito sans"
+    ]
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.76,
+    1,
+    0.57,
+    0.6,
+    0.61,
+    1
+   ],
+   "motion": {
+    "elements": 25,
+    "css": 3,
+    "transitions": 20,
+    "scripted": 2,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 5703,
+     "screens": 5.6,
+     "words": 327,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 5,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 2,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "about-portrait-2.jpeg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "🧁",
+      "💖",
+      "🌸",
+      "💋",
+      "✨"
+     ]
+    },
+    "hero": {
+     "text": "Bringing Your Story to Life",
+     "words": 5,
+     "chars": 27,
+     "lines": 2,
+     "size": 72,
+     "vw": 9.4,
+     "font": "Playfair Display",
+     "weight": 500,
+     "tracking": 0,
+     "leading": 1.25,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.94,
+     "top": 350,
+     "mixedFonts": [
+      "Playfair Display",
+      "Playfair Display italic"
+     ],
+     "gradientText": true,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Bringing Your Story to Life",
+     "words": 5,
+     "lines": 2,
+     "size": 72,
+     "font": "Playfair Display"
+    },
+    "headings": [
+     {
+      "text": "Bringing Your Story to Life",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 72,
+      "vw": 9.4,
+      "font": "Playfair Display",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 350,
+      "mixedFonts": [
+       "Playfair Display",
+       "Playfair Display italic"
+      ],
+      "gradientText": true,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Hey, I'm Elyana",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Playfair Display",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 1188,
+      "mixedFonts": [
+       "Playfair Display",
+       "Playfair Display italic"
+      ],
+      "gradientText": true,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Featured Projects",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Playfair Display",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 2440,
+      "mixedFonts": [
+       "Playfair Display",
+       "Playfair Display italic"
+      ],
+      "gradientText": true,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Short-form & Vertical",
+      "words": 3,
+      "chars": 21,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Playfair Display",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 3171,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Let's Create Together",
+      "words": 3,
+      "chars": 21,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Playfair Display",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 4911,
+      "mixedFonts": [
+       "Playfair Display",
+       "Playfair Display italic"
+      ],
+      "gradientText": true,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "\"Every story deserves to be told beautifully\"",
+      "words": 7,
+      "chars": 45,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Playfair Display",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 5407,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 6,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 6,
+     "medianWords": 3,
+     "mixedFontHeadings": 4
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Nunito Sans",
+       "share": 0.79,
+       "mono": false
+      },
+      {
+       "family": "Playfair Display",
+       "share": 0.21,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      14,
+      16,
+      18,
+      20,
+      24,
+      30,
+      36,
+      48,
+      72
+     ],
+     "sizeCount": 10,
+     "notLoaded": [
+      "Playfair Display"
+     ],
+     "body": {
+      "font": "Nunito Sans",
+      "size": 16,
+      "leading": 1.63,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 72,
+      "vw": 9.4,
+      "font": "Playfair Display",
+      "text": "Bringing Your to Life"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 6,
+     "microLabelShare": 0.036,
+     "microSamples": [
+      "Video Editor & Content Creator",
+      "Scroll",
+      "About Me",
+      "What I Do",
+      "My Work",
+      "Get In Touch"
+     ],
+     "upperShare": 0.04,
+     "centerShare": 0.38,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Video Editor & Content Creator",
+      "above": "Bringing Your Story to Life",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 314
+     },
+     {
+      "text": "About Me",
+      "above": "Hey, I'm Elyana",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 1152
+     },
+     {
+      "text": "My Work",
+      "above": "Featured Projects",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2404
+     },
+     {
+      "text": "Get In Touch",
+      "above": "Let's Create Together",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 4875
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 2276,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#737373",
+       "share": 0.6
+      },
+      {
+       "color": "#0a0a0a",
+       "share": 0.19
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.09
+      },
+      {
+       "color": "#171717",
+       "share": 0.04
+      },
+      {
+       "color": "#e8d1f0",
+       "share": 0.04
+      }
+     ],
+     "button": {
+      "bg": "#7a37be",
+      "hsl": {
+       "h": 270,
+       "s": 0.55,
+       "l": 0.48
+      },
+      "fg": "#fafafa"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 2,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "View My Work",
+      "Let's Connect"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 8,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "img.relative.rounded-2xl → rgba(122, 55, 190, 0.28) 0px 20px 50px -15px",
+      "a.group/project.project-card → rgba(122, 55, 190, 0.18) 0px 8px 30px -8px",
+      "a.group/project.project-card → rgba(122, 55, 190, 0.18) 0px 8px 30px -8px",
+      "a.group/project.project-card → rgba(122, 55, 190, 0.18) 0px 8px 30px -8px"
+     ],
+     "gradients": 8,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.absolute.inset-0 → linear-gradient(oklab(0.999998 -0.00000980496 0.0000234246 / 0.7) 0%, oklab(0.999998 -0.00000980496 0.00002342",
+      "section#about.py-24.md:py-32 → linear-gradient(rgb(230, 222, 237) 0%, rgb(224, 213, 235) 100%)",
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0 0 0 / 0.7) 0%, oklab(0 0 0 / 0.1) 50%, rgba(0, 0, 0, 0) 100%)",
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0 0 0 / 0.7) 0%, oklab(0 0 0 / 0.1) 50%, rgba(0, 0, 0, 0) 100%)"
+     ],
+     "gradientText": 6,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 4,
+     "dashed": 0,
+     "blurred": 4,
+     "roundedBoxes": 16,
+     "boxRadius": 16,
+     "squareMedia": 1,
+     "roundedMedia": 1,
+     "mediaRadius": 18,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 2628
+      },
+      {
+       "count": 4,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 5123
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "bg-image",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 5,
+     "fixed": true,
+     "height": 80,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "nunito sans"
+    ]
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.57,
+    0.96,
+    0.9,
+    0.57,
+    0.6,
+    0.75,
+    0.59,
+    0.85,
+    0.96
+   ],
+   "motion": {
+    "elements": 21,
+    "css": 3,
+    "transitions": 16,
+    "scripted": 2,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 7343,
+     "screens": 8.7,
+     "words": 323,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 5,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 2,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "about-portrait-2.jpeg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "🧁",
+      "💖",
+      "🌸",
+      "💋",
+      "✨"
+     ]
+    },
+    "hero": {
+     "text": "Bringing Your Story to Life",
+     "words": 5,
+     "chars": 27,
+     "lines": 2,
+     "size": 48,
+     "vw": 12.3,
+     "font": "Playfair Display",
+     "weight": 500,
+     "tracking": 0,
+     "leading": 1.25,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.88,
+     "top": 256,
+     "mixedFonts": [
+      "Playfair Display",
+      "Playfair Display italic"
+     ],
+     "gradientText": true,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Bringing Your Story to Life",
+     "words": 5,
+     "lines": 2,
+     "size": 48,
+     "font": "Playfair Display"
+    },
+    "headings": [
+     {
+      "text": "Bringing Your Story to Life",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Playfair Display",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 256,
+      "mixedFonts": [
+       "Playfair Display",
+       "Playfair Display italic"
+      ],
+      "gradientText": true,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Hey, I'm Elyana",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Playfair Display",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 976,
+      "mixedFonts": [
+       "Playfair Display",
+       "Playfair Display italic"
+      ],
+      "gradientText": true,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Featured Projects",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Playfair Display",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 2631,
+      "mixedFonts": [
+       "Playfair Display",
+       "Playfair Display italic"
+      ],
+      "gradientText": true,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Short-form & Vertical",
+      "words": 3,
+      "chars": 21,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Playfair Display",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 3773,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Let's Create Together",
+      "words": 3,
+      "chars": 21,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Playfair Display",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 6239,
+      "mixedFonts": [
+       "Playfair Display",
+       "Playfair Display italic"
+      ],
+      "gradientText": true,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "\"Every story deserves to be told beautifully\"",
+      "words": 7,
+      "chars": 45,
+      "lines": 2,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Playfair Display",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 6995,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 6,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 6,
+     "medianWords": 3,
+     "mixedFontHeadings": 4
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Nunito Sans",
+       "share": 0.79,
+       "mono": false
+      },
+      {
+       "family": "Playfair Display",
+       "share": 0.21,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      14,
+      16,
+      18,
+      20,
+      24,
+      30,
+      36,
+      48
+     ],
+     "sizeCount": 9,
+     "notLoaded": [
+      "Playfair Display"
+     ],
+     "body": {
+      "font": "Nunito Sans",
+      "size": 16,
+      "leading": 1.63,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 43,
+     "max": {
+      "size": 48,
+      "vw": 12.3,
+      "font": "Playfair Display",
+      "text": "Bringing Your to Life"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 6,
+     "microLabelShare": 0.036,
+     "microSamples": [
+      "Video Editor & Content Creator",
+      "Scroll",
+      "About Me",
+      "What I Do",
+      "My Work",
+      "Get In Touch"
+     ],
+     "upperShare": 0.04,
+     "centerShare": 0.39,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Video Editor & Content Creator",
+      "above": "Bringing Your Story to Life",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 200
+     },
+     {
+      "text": "About Me",
+      "above": "Hey, I'm Elyana",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 940
+     },
+     {
+      "text": "My Work",
+      "above": "Featured Projects",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2595
+     },
+     {
+      "text": "Get In Touch",
+      "above": "Let's Create Together",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 6203
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 2499,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f5f5f5",
+       "top": 3921,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.96
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#737373",
+       "share": 0.6
+      },
+      {
+       "color": "#0a0a0a",
+       "share": 0.19
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.09
+      },
+      {
+       "color": "#171717",
+       "share": 0.04
+      },
+      {
+       "color": "#e8d1f0",
+       "share": 0.04
+      }
+     ],
+     "button": {
+      "bg": "#7a37be",
+      "hsl": {
+       "h": 270,
+       "s": 0.55,
+       "l": 0.48
+      },
+      "fg": "#fafafa"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 2,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "View My Work",
+      "Let's Connect"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 8,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "img.relative.rounded-2xl → rgba(122, 55, 190, 0.28) 0px 20px 50px -15px",
+      "a.group/project.project-card → rgba(122, 55, 190, 0.18) 0px 8px 30px -8px",
+      "a.group/project.project-card → rgba(122, 55, 190, 0.18) 0px 8px 30px -8px",
+      "a.group/project.project-card → rgba(122, 55, 190, 0.18) 0px 8px 30px -8px"
+     ],
+     "gradients": 10,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.absolute.inset-0 → linear-gradient(oklab(0.999998 -0.00000980496 0.0000234246 / 0.7) 0%, oklab(0.999998 -0.00000980496 0.00002342",
+      "button.btn-primary → linear-gradient(135deg, rgb(122, 55, 190) 0%, rgb(196, 100, 196) 100%)",
+      "section#about.py-24.md:py-32 → linear-gradient(rgb(230, 222, 237) 0%, rgb(224, 213, 235) 100%)",
+      "div.absolute.inset-0 → linear-gradient(to top, oklab(0 0 0 / 0.7) 0%, oklab(0 0 0 / 0.1) 50%, rgba(0, 0, 0, 0) 100%)"
+     ],
+     "gradientText": 6,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 4,
+     "dashed": 0,
+     "blurred": 4,
+     "roundedBoxes": 16,
+     "boxRadius": 16,
+     "squareMedia": 1,
+     "roundedMedia": 1,
+     "mediaRadius": 18,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 2835
+      },
+      {
+       "count": 4,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 6467
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "bg-image",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 88,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "nunito sans"
+    ]
+   },
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "mixed-font-headline",
+   "width": 1440,
+   "message": "4 headline(s) switch typeface or to italic mid-line (the \"one italic serif word\" move).",
+   "fix": "Set the whole headline in one face. Emphasis comes from the words.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "4 eyebrow/kicker label(s) above headings: \"Video Editor & Content Creator\" above \"Bringing Your Story to Life\"; \"About Me\" above \"Hey, I'm Elyana\"; \"My Work\" above \"Featured Projects\"; \"Get In Touch\" above \"Let's Create Together\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "6 tiny uppercase letter-spaced labels (e.g. \"Video Editor & Content Creator\", \"Scroll\", \"About Me\", \"What I Do\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "emoji",
+   "width": 1440,
+   "message": "Emoji in the page: 🧁 💖 🌸 💋 ✨",
+   "fix": "Remove. Use words or real imagery.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient",
+   "width": 1440,
+   "message": "8 gradient fill(s): div.absolute.inset-0 → linear-gradient(oklab(0.999998 -0.00000980496 0.0000234246 / 0.7) 0%, oklab(0.999998 -0.00000980496 0.00002342 | section#about.py-24.md:py-32 → linear-gradient(rgb(230, 222, 237) 0%, rgb(224, 213, 235) 100%) | div.absolute.inset-0 → linear-gradient(to top, oklab(0 0 0 / 0.7) 0%, oklab(0 0 0 / 0.1) 50%, rgba(0, 0, 0, 0) 100%)",
+   "fix": "Use a flat colour or a real image. The only gradient allowed by default is a neutral scrim over a photo for legibility.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient-text",
+   "width": 1440,
+   "message": "6 gradient-filled text element(s).",
+   "fix": "Solid colour text.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "shadow",
+   "width": 1440,
+   "message": "8 box-shadow(s) on elements at rest: img.relative.rounded-2xl → rgba(122, 55, 190, 0.28) 0px 20px 50px -15px | a.group/project.project-card → rgba(122, 55, 190, 0.18) 0px 8px 30px -8px | a.group/project.project-card → rgba(122, 55, 190, 0.18) 0px 8px 30px -8px",
+   "fix": "Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "button-fx",
+   "width": 1440,
+   "message": "Buttons with gradient fill.",
+   "fix": "Flat fill, one colour.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "4 boxes drawn with a 1px outline.",
+   "fix": "Define a surface by its fill (one tone step from the page) or leave the content unboxed.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "glass",
+   "width": 1440,
+   "message": "4 backdrop-blur surfaces.",
+   "fix": "One blurred sticky bar at most; glass cards are a tell.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "icon-cards",
+   "width": 1440,
+   "message": "1 row(s) of identical cards each topped with a small icon (4 cards).",
+   "fix": "Replace with one composed section from the direction: a narrative split, a list set in large type, or real imagery per item.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "palette-purple",
+   "width": 1440,
+   "message": "Indigo / violet (button #7a37be).",
+   "fix": "Use the accent from the drawn palette.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "font-fallback",
+   "width": 1440,
+   "message": "Typeface(s) declared but not loaded, so a fallback is rendering: Playfair Display",
+   "fix": "Fix the font URL / family name, or the screenshots you are judging are not the design.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "10 different font sizes (12, 14, 16, 18, 20, 24, 30, 36, 48, 96).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 2 picture(s) on the page (2 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\josem\\Documents\\projects\\personal\\elenzer\\.taste-skill\\inspect\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\josem\\Documents\\projects\\personal\\elenzer\\.taste-skill\\inspect\\desktop-page-01.jpg",
+    "C:\\Users\\josem\\Documents\\projects\\personal\\elenzer\\.taste-skill\\inspect\\desktop-page-02.jpg"
+   ]
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\josem\\Documents\\projects\\personal\\elenzer\\.taste-skill\\inspect\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\josem\\Documents\\projects\\personal\\elenzer\\.taste-skill\\inspect\\tablet-page-01.jpg"
+   ]
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\josem\\Documents\\projects\\personal\\elenzer\\.taste-skill\\inspect\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\josem\\Documents\\projects\\personal\\elenzer\\.taste-skill\\inspect\\mobile-page-01.jpg",
+    "C:\\Users\\josem\\Documents\\projects\\personal\\elenzer\\.taste-skill\\inspect\\mobile-page-02.jpg"
+   ]
+  }
+ ]
+}
