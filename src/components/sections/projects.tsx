@@ -96,6 +96,16 @@ const shorts: Project[] = [
     clipStart: 0,
     clipEnd: 5,
   },
+  {
+    id: 103,
+    title: "Reel",
+    category: "Vimeo",
+    description: "Vertical cut.",
+    provider: "vimeo",
+    videoId: "1252516823",
+    clipStart: 0,
+    clipEnd: 5,
+  },
 ];
 
 const buildVideoUrl = (project: Project) => {
