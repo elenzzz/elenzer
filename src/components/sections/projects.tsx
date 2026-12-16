@@ -106,6 +106,16 @@ const shorts: Project[] = [
     clipStart: 0,
     clipEnd: 5,
   },
+  {
+    id: 104,
+    title: "Techmas",
+    category: "Reel",
+    description: "Techmas trend",
+    provider: "instagram",
+    videoId: "Dgk48McMIlJ",
+    clipStart: 0,
+    clipEnd: 5,
+  },
 ];
 
 const buildVideoUrl = (project: Project) => {
